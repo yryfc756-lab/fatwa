@@ -1,0 +1,9 @@
+
+fastapi
+uvicorn
+supabase
+google-generativeai
+groq
+python-multipart
+pypdf
+python-dotenv

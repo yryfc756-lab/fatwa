@@ -1,0 +1,7 @@
+{
+  "name": "Smart Mufti - AI Fatwa System",
+  "description": "A sophisticated RAG-based Islamic Fatwa system using Gemini and Groq architecture for scholarly responses with citations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
